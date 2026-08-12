@@ -12,23 +12,11 @@
 
 ## 목차
 
-1. [팀 소개](#팀-소개)
-2. [주요 기능](#주요-기능)
-3. [기술 스택](#기술-스택)
-4. [폴더 구조](#폴더-구조)
-5. [실행 방법](#실행-방법)
-6. [개발 컨벤션](#개발-컨벤션)
-
-<br>
-
-## 팀 소개
-
-| 역할 | 이름 |
-| --- | --- |
-| PM | 정호정 |
-| DE | 하서윤 |
-| FE | 박서현 |
-| BE | 강경훈, 박소정 |
+1. [주요 기능](#주요-기능)
+2. [기술 스택](#기술-스택)
+3. [폴더 구조](#폴더-구조)
+4. [실행 방법](#실행-방법)
+5. [개발 컨벤션](#개발-컨벤션)
 
 <br>
 
@@ -83,6 +71,7 @@
 **UI**
 ![MUI](https://img.shields.io/badge/MUI-9-007FFF?logo=mui&logoColor=white)
 ![Emotion](https://img.shields.io/badge/Emotion-11-DB7093?logo=css3&logoColor=white)
+![Pretendard](https://img.shields.io/badge/Pretendard-Font-000000)
 
 **상태 관리 / 데이터**
 ![Zustand](https://img.shields.io/badge/Zustand-5-000000)
