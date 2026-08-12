@@ -6,7 +6,6 @@
 
 - SWYP 웹 14기 8팀
 - 진행 기간: 2026.06 ~ 2026.07
-- 배포 링크: (배포 URL 추가 예정)
 
 <br>
 
@@ -24,7 +23,7 @@
 
 ### 1. 홈 / 추천 큐레이션
 
-<video src="https://github.com/Ca-Pick/Frontend/raw/main/docs/videos/home.mp4" controls width="360"></video>
+![홈 데모](./docs/videos/home.gif)
 
 - 홈 화면에서 케이크 가게 큐레이션 노출
 - 인스타그램 임베드로 가게 소개 콘텐츠 확인
@@ -33,7 +32,7 @@
 
 ### 2. 취향 기반 케이크 추천 / 지도 기반 위치 확인
 
-<video src="https://github.com/Ca-Pick/Frontend/raw/main/docs/videos/order.mp4" controls width="360"></video>
+![추천/지도 데모](./docs/videos/order.gif)
 
 - 질문(Chip) 선택으로 취향 파악
 - 태그 검색으로 원하는 케이크 스타일 탐색
@@ -43,7 +42,7 @@
 
 ### 3. 좋아요 / 저장
 
-<video src="https://github.com/Ca-Pick/Frontend/raw/main/docs/videos/saved.mp4" controls width="360"></video>
+![좋아요/저장 데모](./docs/videos/saved.gif)
 
 - 하트 토글로 관심 있는 케이크/가게 저장
 - 저장 목록 페이지에서 모아보기 및 필터링
@@ -51,7 +50,7 @@
 
 ### 4. 로그인 / 인증 / 마이페이지
 
-<video src="https://github.com/Ca-Pick/Frontend/raw/main/docs/videos/mypage.mp4" controls width="360"></video>
+![로그인/마이페이지 데모](./docs/videos/mypage.gif)
 
 - 로그인 폼을 통한 인증
 - 로그인이 필요한 페이지 접근 시 리다이렉트 처리
