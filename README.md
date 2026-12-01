@@ -31,7 +31,7 @@ Ca.pick은 질문과 취향 태그를 고르면 그에 맞는 케이크와 가�
 ## 사용자 흐름
 
 ```mermaid
-flowchart LR
+flowchart TD
     Home["홈<br/>가게 큐레이션"] --> Question["취향 질문<br/>지역 → 대상·형태 → 색감·분위기 → 장식"]
     Question --> Result["추천 결과<br/>태그 기반 검색"]
     Result --> Detail["케이크 상세<br/>가게 정보·지도"]
